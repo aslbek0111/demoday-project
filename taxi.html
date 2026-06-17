@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+</head>
+<body>
+
+     <nav class=" w-full px-10 py-5 flex items-center justify-between bg-black backdrop-blur-lg border-b border-white/10 text-white">
+
+    <!-- Logo -->
+    <h1 class="text-3xl font-bold">
+        Sell<span class="text-purple-400">ix</span>
+    </h1>
+
+    <!-- Menu -->
+    <ul class="flex items-center gap-8 text-[17px]">
+        <li>
+            <a href="#" class="hover:text-purple-400 transition">
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="hover:text-purple-400 transition">
+               
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="hover:text-purple-400 transition">
+                
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html" class="hover:text-purple-400 transition">
+                Contact
+            </a>
+        </li>
+    </ul>
+
+    <!-- Buttons -->
+    <div class="flex items-center gap-4">
+
+        <button class="px-5 py-2 rounded-xl border border-purple-500 hover:bg-purple-500/20 transition">
+            Login
+        </button>
+<a href="accCreate.html">
+        <button class="px-5 py-2 rounded-xl bg-gradient-to-r from-purple-600 to-fuchsia-500 hover:scale-105 transition">
+            Register
+        </button>
+</a>
+<form action="">
+        <button class="px-5 py-2 rounded-xl bg-gradient-to-r from-purple-600 to-fuchsia-500 hover:scale-105 transition">
+            <i class="fa-solid fa-sun"></i>Dark
+        </button>
+</form>
+
+    </div>
+
+</nav><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex gap-[50px] items-center">
+
+
+
+
+     <div id="map" class="h-[700px] w-[900px] ml-[100px] rounded-xl border-4 "></div><br><br><br>
+
+
+                 
+
+
+
+<div class="bg-white w-[350px] p-6 rounded-3xl shadow-2xl h-[600px] ">
+
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-6">
+      <h1 class="text-2xl font-bold">Taxi App</h1>
+
+      <div class="bg-yellow-400 px-3 py-1 rounded-full text-sm font-semibold">
+        Online
+      </div>
+    </div>
+
+    <!-- Location -->
+    <div class="space-y-4">
+
+      <input 
+      type="text"
+      placeholder="Qayerdan?"
+      class="w-full border p-3 rounded-xl outline-none focus:border-yellow-400"
+      >
+
+      <input 
+      type="text"
+      placeholder="Qayerga?"
+      class="w-full border p-3 rounded-xl outline-none focus:border-yellow-400"
+      >
+
+    </div>
+
+    <!-- Taxi Types -->
+    <div class="mt-6">
+
+      <h2 class="font-semibold mb-3">Taxi turi</h2>
+
+      <div class="flex gap-3">
+
+        <button class="bg-black text-white px-4 py-3 rounded-xl w-full hover:scale-105 duration-300">
+          Economy
+        </button>
+
+        <button class="bg-gray-200 px-4 py-3 rounded-xl w-full hover:scale-105 duration-300">
+          Comfort
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- Price -->
+    <div class="mt-6 bg-gray-100 p-4 rounded-2xl flex justify-between items-center">
+
+      <div>
+        <p class="text-gray-500 text-sm">Narxi</p>
+        <h3 class="text-2xl font-bold">$5.20</h3>
+      </div>
+
+      <div class="text-green-500 font-semibold">
+        5 min
+      </div>
+
+    </div>
+
+    <!-- Button -->
+    <button 
+    id="btn"
+    class="w-full bg-yellow-400 py-4 rounded-2xl mt-6 font-bold hover:bg-yellow-500 duration-300">
+      Taxi chaqirish
+    </button>
+
+  </div>
+
+
+
+
+  <script>
+    
+    const btn = document.getElementById("btn")
+
+    btn.addEventListener("click", () => {
+      alert("Taxi chaqirildi 🚕")
+    })
+
+  </script>
+
+
+</div><br><br><br>
+
+
+
+
+<div class="flex justify-center">
+<iframe width="800" height="600" src="https://www.youtube.com/embed/BXvIOwY_wPM" title="Taxi Animation in After Effects" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div><br><br><br>
+
+
+
+
+
+<div class="h-[200px] bg-black flex">
+
+    <div>
+   <h1 class="text-3xl font-bold text-white pl-[100px] pt-[30px]">
+        Sell<span class="text-purple-400">ix</span>
+    </h1>
+
+
+    <div class="flex gap-[30px] text-center">
+    <p class=" text-white font-bold text-3xl pl-[100px]">Follow us:</p>
+    <i class="fa-brands fa-facebook text-white text-3xl"></i>
+    <i class="fa-brands fa-instagram text-white text-3xl"></i>
+    <i class="fa-brands fa-tiktok text-white text-3xl"></i>
+    </div>
+</div>
+    
+
+
+<div class="pl-[800px] pt-[50px]">
+    <img src="brand icon.png" alt="" class="w-28 h-28 object-contain ml-[70px]">
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@{{< current_version >}}/dist/flowbite.min.js"></script>
+    <script src="location.js"></script>
+    
+</body>
+</html>
